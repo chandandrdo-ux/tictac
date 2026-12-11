@@ -1,0 +1,6 @@
+{
+  "name": "Tic-Tac-Fun!",
+  "description": "A playful arcade Tic-Tac-Toe game featuring Beat the Bot and 2-Player Pass & Play modes in a Best-of-3 series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

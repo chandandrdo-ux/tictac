@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Fun! — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3a5dd4dcb62d96d7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sunny-amber': '#FFB703',
+        'on-sunny-amber': '#271900',
+        'mint-win': '#15803D',
+        'on-mint-win': '#FFFFFF',
+        'ink-border': '#271717',
+        'light-primary': '#B7102A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DB313F',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#5BB8FE',
+        'light-on-secondary-container': '#00476E',
+        'light-tertiary': '#7A5500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#996C00',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271717',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F1D3D2',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E8',
+        'light-surface-container-high': '#FFE1E0',
+        'light-surface-container-highest': '#F9DCDA',
+        'light-on-surface': '#271717',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E4BEBC',
+        'light-inverse-surface': '#3E2C2B',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3B1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#FF535B',
+        'dark-on-primary-container': '#2C0003',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#3198DC',
+        'dark-on-secondary-container': '#001221',
+        'dark-tertiary': '#FFBA27',
+        'dark-on-tertiary': '#422C00',
+        'dark-tertiary-container': '#BD8700',
+        'dark-on-tertiary-container': '#1A0F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E0F0F',
+        'dark-on-background': '#F9DCDA',
+        'dark-surface': '#1E0F0F',
+        'dark-surface-dim': '#1E0F0F',
+        'dark-surface-bright': '#473534',
+        'dark-surface-container-lowest': '#180A0A',
+        'dark-surface-container-low': '#271717',
+        'dark-surface-container': '#2C1B1B',
+        'dark-surface-container-high': '#372625',
+        'dark-surface-container-highest': '#433030',
+        'dark-on-surface': '#F9DCDA',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E4BEBC',
+        'dark-outline': '#AB8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#F9DCDA',
+        'dark-inverse-on-surface': '#3E2C2B',
+        'dark-inverse-primary': '#BB152C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'mono-score': ['22px', { lineHeight: '26px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'mark-pop': '220ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'mark-pop': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'mark-pop': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .arcade-block {
+      border: 3px solid #271717;
+      box-shadow: 0 4px 0 #271717;
+    }
+    .arcade-block-sm {
+      border: 2px solid #271717;
+      box-shadow: 0 2px 0 #271717;
+    }
+    .arcade-press:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #271717;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Top Header -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="arcade-block-sm w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="font-display text-headline-md" data-design-text-token="headline-md">X</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Tic-Tac-Fun!</h1>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: chip-with-icon -->
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="arcade-block-sm inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-sunny-amber text-on-sunny-amber font-label text-label-sm">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+          <span data-design-text-token="label-sm" id="streak-label">3 Wins</span>
+        </button>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="sound-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle sound" class="arcade-block-sm arcade-press inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" id="sound-icon">volume_up</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mascot Hero Banner -->
+    <main class="flex flex-col gap-gutter-lg flex-1">
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="arcade-block bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKS9ylWbUjy7qWQ2MvW51kOG3NtG1CLE3Uwsjf5Luet5PxKMaOUZ4TjQIXkQqxG2TsikfeyPb9GI0XPic8ZnyyucTP33T4NQp_JK4tiB63fld_exOwO_aAeu2u14Qx2xkX2-PV77ZZ832b0KvucnuYKl_g9cZcUYBVaSsC7hEe3jQKcTe1tmFIYudzhEtbfilxAPfY3nCaaHNTzPbGTkC3gu5Oca931MMk7tN34A1yu7fLzwM" alt="Cute red dinosaur holding X and blue unicorn holding O beside a colourful tic-tac-toe board" class="w-full h-44 object-cover rounded-md border-2 border-ink-border" data-stitch-original-src="e65806b441eaf02f===../../images/mascot_hero.jpg">
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+          <div class="flex flex-col">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dino vs Unicorn</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Race to get 3 in a row and win the crown!</p>
+          </div>
+          <span class="arcade-block-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">Best of 3</span>
+        </div>
+      </article>
+
+      <!-- Game Mode Selection -->
+      <section class="flex flex-col gap-gutter-md" aria-label="Choose game mode">
+        <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pick How to Play</h2>
+
+        <!-- Mode 1: Beat the Bot -->
+        <a href="../game-board/TicTacFunBoard.html?mode=bot" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="arcade-block arcade-press block bg-light-primary text-light-on-primary rounded-lg p-gutter-lg transition-transform duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="arcade-block-sm w-12 h-12 rounded-md bg-sunny-amber text-on-sunny-amber flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">smart_toy</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">Beat the Bot</h3>
+                <p class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">1 Player vs Robo-Buddy</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-on-primary" aria-hidden="true">play_arrow</span>
+          </div>
+        </a>
+
+        <!-- Mode 2: 2 Players -->
+        <a href="../game-board/TicTacFunBoard.html?mode=2p" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="arcade-block arcade-press block bg-light-secondary text-light-on-secondary rounded-lg p-gutter-lg transition-transform duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="arcade-block-sm w-12 h-12 rounded-md bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-headline-md text-light-on-secondary" data-design-text-token="headline-md">Play Together</h3>
+                <p class="font-body text-body-md text-light-on-secondary" data-design-text-token="body-md">2 Players Pass &amp; Play</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-on-secondary" aria-hidden="true">play_arrow</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- Bot Difficulty & Team Picker -->
+      <section class="arcade-block bg-light-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-sm" aria-label="Game options">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Bot Level</span>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" data-diff="easy" class="diff-chip arcade-block-sm px-gutter-md py-gutter-xs rounded-full bg-sunny-amber text-on-sunny-amber font-label text-label-sm transition-transform duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Easy</span>
+            </button>
+            <button type="button" data-diff="smart" class="diff-chip arcade-block-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm transition-transform duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Smart</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Primary Quick Play CTA -->
+    <footer class="pt-gutter-xs">
+      <a id="quick-play-cta" href="../game-board/TicTacFunBoard.html?mode=bot" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="arcade-block arcade-press w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-sunny-amber text-on-sunny-amber font-body text-label-lg transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined" aria-hidden="true">sports_esports</span>
+        <span data-design-text-token="label-lg">Start Quick Match</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var soundBtn = document.getElementById('sound-toggle');
+      var soundIcon = document.getElementById('sound-icon');
+      var soundOn = true;
+
+      if (soundBtn && soundIcon) {
+        soundBtn.addEventListener('click', function () {
+          soundOn = !soundOn;
+          soundIcon.textContent = soundOn ? 'volume_up' : 'volume_off';
+        });
+      }
+
+      var diffChips = document.querySelectorAll('.diff-chip');
+      var quickPlay = document.getElementById('quick-play-cta');
+      var selectedDiff = 'easy';
+
+      diffChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          selectedDiff = chip.getAttribute('data-diff') || 'easy';
+          diffChips.forEach(function (c) {
+            c.classList.remove('bg-sunny-amber', 'text-on-sunny-amber');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface');
+          });
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface');
+          chip.classList.add('bg-sunny-amber', 'text-on-sunny-amber');
+          if (quickPlay) {
+            quickPlay.setAttribute('href', '../game-board/TicTacFunBoard.html?mode=bot&diff=' + selectedDiff);
+          }
+          try {
+            localStorage.setItem('ttf_diff', selectedDiff);
+          } catch (e) {}
+        });
+      });
+
+      try {
+        var wins = localStorage.getItem('ttf_wins');
+        var streakEl = document.getElementById('streak-label');
+        if (wins && streakEl) {
+          streakEl.textContent = wins + ' Wins';
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

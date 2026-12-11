@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sunny-amber: #FFB703;
+  --color-on-sunny-amber: #271900;
+  --color-mint-win: #15803D;
+  --color-on-mint-win: #FFFFFF;
+  --color-ink-border: #271717;
+
+  --color-light-primary: #B7102A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DB313F;
+  --color-light-on-primary-container: #FFFBFF;
+  --color-light-secondary: #006398;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #5BB8FE;
+  --color-light-on-secondary-container: #00476E;
+  --color-light-tertiary: #7A5500;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #996C00;
+  --color-light-on-tertiary-container: #FFFBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F7;
+  --color-light-on-background: #271717;
+  --color-light-surface: #FFF8F7;
+  --color-light-surface-dim: #F1D3D2;
+  --color-light-surface-bright: #FFF8F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0EF;
+  --color-light-surface-container: #FFE9E8;
+  --color-light-surface-container-high: #FFE1E0;
+  --color-light-surface-container-highest: #F9DCDA;
+  --color-light-on-surface: #271717;
+  --color-light-surface-variant: #FFDAD8;
+  --color-light-on-surface-variant: #5B403F;
+  --color-light-outline: #8F6F6E;
+  --color-light-outline-variant: #E4BEBC;
+  --color-light-inverse-surface: #3E2C2B;
+  --color-light-inverse-on-surface: #FFEDEB;
+  --color-light-inverse-primary: #FFB3B1;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 20px;
+
+  --font-display: "Boogaloo", sans-serif;
+  --font-headline: "Boogaloo", sans-serif;
+  --font-title: "Capriola", sans-serif;
+  --font-body: "Capriola", sans-serif;
+  --font-label: "Capriola", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 48px;
+  --text-display-lg--letter-spacing: 0px;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: 0px;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: 0px;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0px;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+
+  --text-mono-score: 22px;
+  --text-mono-score--line-height: 26px;
+  --text-mono-score--letter-spacing: -0.5px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.arcade-block {
+  border: 3px solid #271717;
+  box-shadow: 0 4px 0 #271717;
+}
+
+.arcade-block-sm {
+  border: 2px solid #271717;
+  box-shadow: 0 2px 0 #271717;
+}
+
+.arcade-press:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #271717;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.mark-animate {
+  animation: popIn 220ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark-animate {
+    animation: none;
+  }
+  .arcade-press:active:not(:disabled) {
+    transform: none;
+  }
+}
